@@ -132,7 +132,17 @@ const ARCHIVE_MONTHS = [
 export const BlogPage: React.FC = () => {
   // Real, static post content — committed to the repo so every visitor and
   // every search engine sees the exact same thing (see src/data/blogPosts.ts).
-  const BLOG_POSTS: BlogPost[] = STATIC_BLOG_POSTS;
+  const BLOG_POSTS: BlogPost[] = STATIC_BLOG_POSTS.filter((post) =>
+    Boolean(
+      post &&
+      typeof post.title === 'string' &&
+      typeof post.slug === 'string' &&
+      typeof post.excerpt === 'string' &&
+      Array.isArray(post.content) &&
+      post.author && typeof post.author.name === 'string' &&
+      Array.isArray(post.tags)
+    )
+  );
 
   // Single Post Page View, driven by the URL (/blog/:slug) rather than
   // component state — this is what makes each article its own real,
