@@ -81,6 +81,23 @@ interface BlogPost {
   imageUrl?: string;
 }
 
+
+
+const renderInlineMarkdown = (text: string): React.ReactNode => {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g);
+  return parts.map((part, index) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) {
+      const href = link[2];
+      const external = !href.startsWith('https://www.mydpdigital.in');
+      return <a key={index} href={href} className="text-[#FF2E9A] underline underline-offset-2 hover:text-[#B026FF]" {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{link[1]}</a>;
+    }
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    return part;
+  });
+};
+
 const CATEGORIES = [
   'All Categories',
   'Web Design & Funnels',
@@ -115,7 +132,17 @@ const ARCHIVE_MONTHS = [
 export const BlogPage: React.FC = () => {
   // Real, static post content — committed to the repo so every visitor and
   // every search engine sees the exact same thing (see src/data/blogPosts.ts).
-  const BLOG_POSTS: BlogPost[] = STATIC_BLOG_POSTS;
+  const BLOG_POSTS: BlogPost[] = STATIC_BLOG_POSTS.filter((post) =>
+    Boolean(
+      post &&
+      typeof post.title === 'string' &&
+      typeof post.slug === 'string' &&
+      typeof post.excerpt === 'string' &&
+      Array.isArray(post.content) &&
+      post.author && typeof post.author.name === 'string' &&
+      Array.isArray(post.tags)
+    )
+  );
 
   // Single Post Page View, driven by the URL (/blog/:slug) rather than
   // component state — this is what makes each article its own real,
@@ -529,7 +556,7 @@ export const BlogPage: React.FC = () => {
                             className="text-xl sm:text-2xl lg:text-3xl font-black text-white pt-6 pb-2 tracking-tight border-b border-white/10 flex items-center gap-2"
                           >
                             <span className="w-2 h-6 rounded-full bg-gradient-to-b from-[#FF2E9A] to-[#B026FF]" />
-                            <span>{paragraph.replace('### ', '')}</span>
+                            <span>{renderInlineMarkdown(paragraph.replace('### ', ''))}</span>
                           </h2>
                         );
                       }
@@ -544,14 +571,14 @@ export const BlogPage: React.FC = () => {
                               <div key={i} className="flex items-start gap-3 text-xs sm:text-sm text-white/90">
                                 <CheckCircle2 size={16} className="text-[#25D366] shrink-0 mt-0.5" />
                                 <div>
-                                  <span>{it.replace(/^[0-9]+\.\s+|\-\s+/, '')}</span>
+                                  <span>{renderInlineMarkdown(it.replace(/^[0-9]+\.\s+|\-\s+/, ''))}</span>
                                 </div>
                               </div>
                             ))}
                           </div>
                         );
                       }
-                      return <p key={pIdx} className="leading-relaxed">{paragraph}</p>;
+                      return <p key={pIdx} className="leading-relaxed">{renderInlineMarkdown(paragraph)}</p>;
                     })}
                   </div>
 
@@ -1307,7 +1334,7 @@ export const BlogPage: React.FC = () => {
                     if (paragraph.startsWith('### ')) {
                       return (
                         <h3 key={pIdx} className="text-xl sm:text-2xl font-black text-white pt-4 tracking-tight">
-                          {paragraph.replace('### ', '')}
+                          {renderInlineMarkdown(paragraph.replace('### ', ''))}
                         </h3>
                       );
                     }
@@ -1318,13 +1345,13 @@ export const BlogPage: React.FC = () => {
                           {items.map((it, i) => (
                             <div key={i} className="flex items-start gap-2 text-xs sm:text-sm text-white/90">
                               <CheckCircle2 size={16} className="text-[#25D366] shrink-0 mt-0.5" />
-                              <span>{it.replace(/^[0-9]+\.\s+|\-\s+/, '')}</span>
+                              <span>{renderInlineMarkdown(it.replace(/^[0-9]+\.\s+|\-\s+/, ''))}</span>
                             </div>
                           ))}
                         </div>
                       );
                     }
-                    return <p key={pIdx}>{paragraph}</p>;
+                    return <p key={pIdx}>{renderInlineMarkdown(paragraph)}</p>;
                   })}
                 </div>
 
