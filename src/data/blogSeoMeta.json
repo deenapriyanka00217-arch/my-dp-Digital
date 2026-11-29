@@ -154,5 +154,45 @@
   "social-media-management-pricing-chennai": {
     "title": "Social Media Management Pricing in Chennai",
     "description": "Understand what social media management packages may include, from content planning and design to publishing, engagement and performance reporting."
+  },
+  "google-ads-lead-form-assets-guide": {
+    "title": "Google Ads Lead Form Assets: Setup & Best Practices",
+    "description": "Learn how Google Ads lead form assets work, who can use them, what to ask, how to deliver leads and how to measure quality."
+  },
+  "click-to-whatsapp-ads-for-business-guide": {
+    "title": "Click-to-WhatsApp Ads: Lead Quality Checklist",
+    "description": "Plan click-to-WhatsApp ads with a clear offer, chat opener, qualifying questions, response owner and lead-quality measurement."
+  },
+  "google-business-profile-verification-guide": {
+    "title": "Google Business Profile Verification Guide",
+    "description": "Prepare for Google Business Profile verification with accurate details, signage, location evidence and a checklist for the method Google offers."
+  },
+  "youtube-community-posts-business-guide": {
+    "title": "YouTube Community Posts for Businesses",
+    "description": "Learn how businesses can use YouTube Posts for polls, updates, images, questions and video promotion without treating them as a substitute for videos."
+  },
+  "wordpress-cache-vs-cdn-guide": {
+    "title": "WordPress Cache vs CDN: What Each Does",
+    "description": "Compare WordPress page, object and browser caching with a CDN. Learn where each layer helps, what to test and how to avoid cache conflicts."
+  },
+  "duplicate-google-business-profile-guide": {
+    "title": "Duplicate Google Business Profile: Fix Guide",
+    "description": "Learn how to identify a duplicate Google Business Profile, distinguish it from a separate eligible business and follow Google's resolution guidance."
+  },
+  "google-analytics-consent-mode-guide": {
+    "title": "GA4 Consent Mode: Setup & Measurement Guide",
+    "description": "Understand Google Consent Mode, consent types, basic and advanced implementation, tag updates and why privacy choices must be respected."
+  },
+  "meta-ads-attribution-window-guide": {
+    "title": "Meta Ads Attribution Windows Explained (2026)",
+    "description": "Understand Meta Ads click, view and engage-through attribution windows, the 2026 changes and how to compare results fairly."
+  },
+  "google-ads-search-vs-display-network-guide": {
+    "title": "Google Ads Search vs Display Network | My DP Digital",
+    "description": "Compare Google Ads Search and Display networks, their placements, goals, measurement and when a small business should test each."
+  },
+  "website-typography-readability-guide": {
+    "title": "Website Typography: A Readability Checklist",
+    "description": "Improve website readability with practical checks for font size, line length, hierarchy, spacing, contrast, mobile scaling and text accessibility."
   }
 }
