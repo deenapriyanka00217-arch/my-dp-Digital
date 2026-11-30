@@ -1503,11 +1503,11 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 {
-  "id": "title-tag-vs-h1-website-seo",
-  "slug": "title-tag-vs-h1-website-seo",
-  "title": "Title Tag vs H1: How Website Titles and Headings Work Together",
-  "excerpt": "The title tag and H1 heading serve different purposes. Learn how to write each so visitors and search systems can understand the page.",
-  "content": [
+  id: "title-tag-vs-h1-website-seo",
+  slug: "title-tag-vs-h1-website-seo",
+  title: "Title Tag vs H1: How Website Titles and Headings Work Together",
+  excerpt: "The title tag and H1 heading serve different purposes. Learn how to write each so visitors and search systems can understand the page.",
+  content: [
     "The title tag and H1 heading are related, but they are not the same element. The HTML title helps describe a page in browser tabs and can influence the title Google displays in search results. The H1 is the main visible heading on the page, helping visitors understand what they are reading. They should communicate the same topic, but they do not need to be identical.",
     "### Where each element appears",
     "The title tag is part of the document's HTML metadata. It is commonly shown in the browser tab and may be used as the title link in search results. Google can generate a different title link when it believes another page element or text better describes the page.",
@@ -1541,29 +1541,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [Google's title-link documentation](https://developers.google.com/search/docs/appearance/title-link)\n- [Google Search Central SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)\n- [MDN: HTML heading elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "Web Design",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "Web Design",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "OnPageSEO",
     "WebsiteDesign",
     "Content"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#B026FF] to-[#FFB700]"
+  isSticky: false,
+  featuredImgColor: "from-[#B026FF] to-[#FFB700]"
 },
 {
-  "id": "seo-keyword-cannibalization-find-fix",
-  "slug": "seo-keyword-cannibalization-find-fix",
-  "title": "SEO Keyword Cannibalization: Find Competing URLs and Consolidate Carefully",
-  "excerpt": "Two pages appearing for the same query are not automatically a problem. Use this process to confirm real intent overlap before changing URLs or content.",
-  "content": [
+  id: "seo-keyword-cannibalization-find-fix",
+  slug: "seo-keyword-cannibalization-find-fix",
+  title: "SEO Keyword Cannibalization: Find Competing URLs and Consolidate Carefully",
+  excerpt: "Two pages appearing for the same query are not automatically a problem. Use this process to confirm real intent overlap before changing URLs or content.",
+  content: [
     "Keyword cannibalization is often used to describe two or more pages on the same website that compete for the same search intent. The phrase can be useful, but it is easy to overreact: Google may show multiple pages from one site for a query, and that is not automatically a problem. The goal is to make the site's content and preferred URLs clear, not to force every keyword onto exactly one page.",
     "### What does real cannibalization look like?",
     "A stronger case exists when two URLs repeatedly appear for the same query group, both attempt to satisfy the same need, and neither page has a clear role. For example, a business might have two nearly identical service pages describing the same service and location, with different headings but little difference in useful content.",
@@ -1599,29 +1599,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [Google's canonicalization guidance](https://developers.google.com/search/docs/crawling-indexing/canonicalization)\n- [Google Search Central: maintaining your website's SEO](https://developers.google.com/search/docs/fundamentals/get-started)\n- [Google Search technical requirements](https://developers.google.com/search/docs/essentials/technical)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "SEO & Growth",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "SEO & Growth",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "SEO",
     "ContentStrategy",
     "URLMapping"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]"
+  isSticky: false,
+  featuredImgColor: "from-[#FFB700] to-[#FF2E9A]"
 },
 {
-  "id": "technical-seo-audit-checklist-small-business",
-  "slug": "technical-seo-audit-checklist-small-business",
-  "title": "Technical SEO Audit Checklist: 12 Checks Before You Diagnose Rankings",
-  "excerpt": "A practical technical SEO audit for small business websites: start with crawl access, indexability, URL signals, internal links and the issues that matter most.",
-  "content": [
+  id: "technical-seo-audit-checklist-small-business",
+  slug: "technical-seo-audit-checklist-small-business",
+  title: "Technical SEO Audit Checklist: 12 Checks Before You Diagnose Rankings",
+  excerpt: "A practical technical SEO audit for small business websites: start with crawl access, indexability, URL signals, internal links and the issues that matter most.",
+  content: [
     "A useful technical SEO audit is not a hunt for every warning a tool can produce. It is a structured review of whether important pages can be discovered, crawled, rendered, understood and served reliably. Start with evidence, prioritise the pages that matter to the business, and avoid treating a tool's score as a Google ranking measurement.",
     "### 1. Confirm that the important pages are accessible",
     "Open a representative set of URLs as a logged-out visitor. Check that pages load, return the expected content and do not require a login or unusual interaction. A page that is unavailable to users or crawlers cannot reliably serve its intended search purpose. Record the exact URL and response, not just a screenshot of an audit score.",
@@ -1655,29 +1655,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [Google Search technical requirements](https://developers.google.com/search/docs/essentials/technical)\n- [Google Search crawling and indexing documentation](https://developers.google.com/search/docs/crawling-indexing)\n- [Google Search Central: maintaining your website's SEO](https://developers.google.com/search/docs/fundamentals/get-started)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "SEO & Growth",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "SEO & Growth",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "TechnicalSEO",
     "SEO",
     "SmallBusiness"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]"
+  isSticky: false,
+  featuredImgColor: "from-[#FFB700] to-[#FF2E9A]"
 },
 {
-  "id": "google-ads-campaign-structure-small-business",
-  "slug": "google-ads-campaign-structure-small-business",
-  "title": "Google Ads Campaign Structure: Account, Campaign, Ad Group and Keyword",
-  "excerpt": "A practical explanation of Google Ads account structure, from campaign goals and budgets to focused ad groups, keywords and matching landing pages.",
-  "content": [
+  id: "google-ads-campaign-structure-small-business",
+  slug: "google-ads-campaign-structure-small-business",
+  title: "Google Ads Campaign Structure: Account, Campaign, Ad Group and Keyword",
+  excerpt: "A practical explanation of Google Ads account structure, from campaign goals and budgets to focused ad groups, keywords and matching landing pages.",
+  content: [
     "A clear Google Ads campaign structure makes budgets, targeting, ads and landing pages easier to manage. The aim is not to create as many campaigns or ad groups as possible. It is to organise the account around meaningful business goals so that each section can be reviewed and improved without mixing unrelated offers or audiences.",
     "### Understand the three main levels",
     "Google Ads is organised around an account, campaigns and ad groups. The account holds billing and account-wide settings. Campaigns have their own budget and settings, including where ads may appear and how they are targeted. Ad groups contain closely related ads and keywords or other targeting elements.",
@@ -1709,29 +1709,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [Google Ads account organisation](https://support.google.com/google-ads/answer/1704396?ctx=topic&hl=en&topic=1713938)\n- [Create a Search campaign](https://support.google.com/google-ads/answer/9510373/create-a-search-campaign)\n- [Account, campaign and ad group performance](https://support.google.com/google-ads/answer/2404036?hl=en-en)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "Paid Ads",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "Paid Ads",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "GoogleAds",
     "PaidAds",
     "CampaignStructure"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#00C4FF] to-[#FF2E9A]"
+  isSticky: false,
+  featuredImgColor: "from-[#00C4FF] to-[#FF2E9A]"
 },
 {
-  "id": "email-marketing-metrics-beyond-open-rate",
-  "slug": "email-marketing-metrics-beyond-open-rate",
-  "title": "Email Marketing Metrics: What to Measure Beyond Open Rate",
-  "excerpt": "Open rate is only one signal. Use this guide to interpret clicks, delivery, bounce, unsubscribe, complaint and conversion metrics in an email campaign.",
-  "content": [
+  id: "email-marketing-metrics-beyond-open-rate",
+  slug: "email-marketing-metrics-beyond-open-rate",
+  title: "Email Marketing Metrics: What to Measure Beyond Open Rate",
+  excerpt: "Open rate is only one signal. Use this guide to interpret clicks, delivery, bounce, unsubscribe, complaint and conversion metrics in an email campaign.",
+  content: [
     "Email marketing metrics help you understand whether a campaign reached subscribers, whether they interacted with the content and whether the message contributed to a meaningful action. Open rate is only one signal, and it can be affected by privacy features and automated activity. A useful review combines delivery, clicks, conversions, audience quality and the purpose of the campaign.",
     "### Start with the campaign's goal",
     "Before looking at the report, write down the campaign's intended action. A newsletter may be designed to share useful information, a product email may encourage a purchase, and a service email may invite a booking or enquiry. The goal determines which metrics are most useful.",
@@ -1766,29 +1766,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [Mailchimp custom report metrics](https://mailchimp.com/help/custom-report-metrics/)\n- [Mailchimp open and click rates](https://mailchimp.com/help/about-open-and-click-rates/)\n- [How to measure email marketing success](https://mailchimp.com/resources/how-to-measure-your-email-marketing-success/)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "Digital Marketing",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "Digital Marketing",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "EmailMarketing",
     "Analytics",
     "ContentMarketing"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#FF2E9A] to-[#B026FF]"
+  isSticky: false,
+  featuredImgColor: "from-[#FF2E9A] to-[#B026FF]"
 },
 {
-  "id": "google-ads-account-audit-checklist",
-  "slug": "google-ads-account-audit-checklist",
-  "title": "Google Ads Account Audit Checklist: 14 Checks Before You Optimise",
-  "excerpt": "A practical Google Ads account review checklist for advertisers who want to identify tracking, targeting, structure and landing-page issues before making changes.",
-  "content": [
+  id: "google-ads-account-audit-checklist",
+  slug: "google-ads-account-audit-checklist",
+  title: "Google Ads Account Audit Checklist: 14 Checks Before You Optimise",
+  excerpt: "A practical Google Ads account review checklist for advertisers who want to identify tracking, targeting, structure and landing-page issues before making changes.",
+  content: [
     "A Google Ads audit should identify the problems that affect measurement, targeting, relevance and the way the account is managed. It is not a promise that a checklist will improve performance by a fixed amount. Review the account, document evidence, prioritise the most important changes and avoid making several unrelated edits at once.",
     "### 1. Confirm the campaign goals",
     "Review the business objective for each campaign. Is it designed to generate calls, enquiries, purchases, qualified leads or another action? Campaigns with different goals may need different conversion actions and landing pages.",
@@ -1827,29 +1827,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [Account, campaign and ad group performance](https://support.google.com/google-ads/answer/2404036?hl=en-en)\n- [About keyword matching options](https://support.google.com/google-ads/answer/7478529?hl=en-IN)\n- [Google Ads spending limits](https://support.google.com/google-ads/answer/10486637/about-spending-limits)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "Paid Ads",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "Paid Ads",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "GoogleAds",
     "PaidAds",
     "Audit"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#00C4FF] to-[#FF2E9A]"
+  isSticky: false,
+  featuredImgColor: "from-[#00C4FF] to-[#FF2E9A]"
 },
 {
-  "id": "ga4-channel-grouping-explained",
-  "slug": "ga4-channel-grouping-explained",
-  "title": "GA4 Channel Grouping: What Each Traffic Channel Means",
-  "excerpt": "A practical guide to GA4 channel grouping: learn what default, session and first-user channel groups represent and how to interpret them in reports.",
-  "content": [
+  id: "ga4-channel-grouping-explained",
+  slug: "ga4-channel-grouping-explained",
+  title: "GA4 Channel Grouping: What Each Traffic Channel Means",
+  excerpt: "A practical guide to GA4 channel grouping: learn what default, session and first-user channel groups represent and how to interpret them in reports.",
+  content: [
     "GA4 channel grouping is a rule-based way of organising traffic sources into marketing categories such as Organic Search, Paid Search, Direct, Email, Referral and Organic Social. It helps you review how users and sessions arrive at a website without analysing every source and medium separately.",
     "### What is a channel group?",
     "A channel group is a category that classifies traffic using source, medium, campaign information and other rules. For example, traffic from a search engine that is not identified as advertising may be grouped as Organic Search, while paid search traffic may be grouped as Paid Search.",
@@ -1887,29 +1887,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [GA4 default channel group definitions](https://support.google.com/analytics/answer/9756891)\n- [Google Analytics URL builders and campaign parameters](https://support.google.com/analytics/answer/10917952?hl=en)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "Digital Marketing",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "Digital Marketing",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "GA4",
     "Analytics",
     "Marketing"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#FF2E9A] to-[#B026FF]"
+  isSticky: false,
+  featuredImgColor: "from-[#FF2E9A] to-[#B026FF]"
 },
 {
-  "id": "website-maintenance-checklist-small-business",
-  "slug": "website-maintenance-checklist-small-business",
-  "title": "Website Maintenance Checklist: Monthly, Quarterly and Annual Tasks",
-  "excerpt": "A website maintenance checklist for small business owners: monthly checks, quarterly reviews and annual renewal tasks that keep the site usable and reliable.",
-  "content": [
+  id: "website-maintenance-checklist-small-business",
+  slug: "website-maintenance-checklist-small-business",
+  title: "Website Maintenance Checklist: Monthly, Quarterly and Annual Tasks",
+  excerpt: "A website maintenance checklist for small business owners: monthly checks, quarterly reviews and annual renewal tasks that keep the site usable and reliable.",
+  content: [
     "A website needs attention after launch. Updates, backups, forms, security, links, content and renewals all affect whether visitors can use the site and whether the business can recover from a problem. A maintenance checklist helps turn these tasks into a routine instead of waiting for something to break.",
     "### Monthly checks",
     "### 1. Test the main enquiry path",
@@ -1952,29 +1952,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [WordPress site maintenance](https://wordpress.org/documentation/article/wordpress-site-maintenance/)\n- [Updating WordPress](https://wordpress.org/documentation/article/updating-wordpress/)\n- [WordPress.com backup guidance](https://wordpress.com/support/back-up-your-site/)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "Web Design",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "Web Design",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "WebsiteDevelopment",
     "Maintenance",
     "SmallBusiness"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#25D366] to-[#00C4FF]"
+  isSticky: false,
+  featuredImgColor: "from-[#25D366] to-[#00C4FF]"
 },
 {
-  "id": "wordpress-seo-plugin-choose-configure",
-  "slug": "wordpress-seo-plugin-choose-configure",
-  "title": "WordPress SEO Plugins: How to Choose and Configure One",
-  "excerpt": "SEO plugins can simplify metadata and sitemap settings, but they cannot replace useful content or technical checks. Learn how to choose and configure one.",
-  "content": [
+  id: "wordpress-seo-plugin-choose-configure",
+  slug: "wordpress-seo-plugin-choose-configure",
+  title: "WordPress SEO Plugins: How to Choose and Configure One",
+  excerpt: "SEO plugins can simplify metadata and sitemap settings, but they cannot replace useful content or technical checks. Learn how to choose and configure one.",
+  content: [
     "A WordPress SEO plugin can make common on-page settings easier to manage, such as page titles, meta descriptions, XML sitemaps, canonical URLs and some structured data. The plugin is a tool, not a ranking shortcut. Choose one that fits the site's workflow, configure the essentials, and avoid installing several plugins that try to control the same SEO settings.",
     "### What an SEO plugin can help with",
     "Depending on the plugin and its configuration, an SEO plugin may help you:",
@@ -2015,29 +2015,29 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [WordPress.org SEO plugin directory](https://wordpress.org/plugins/tags/seo/)\n- [SEOPress on WordPress.org](https://wordpress.org/plugins/wp-seopress/)\n- [WordPress updates documentation](https://wordpress.org/documentation/article/dashboard-updates-screen/)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "WordPress",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "WordPress",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "WordPress",
     "SEO",
     "Plugins"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#25D366] to-[#B026FF]"
+  isSticky: false,
+  featuredImgColor: "from-[#25D366] to-[#B026FF]"
 },
 {
-  "id": "meta-ads-learning-phase-explained",
-  "slug": "meta-ads-learning-phase-explained",
-  "title": "Meta Ads Learning Phase: What It Means and When to Wait",
-  "excerpt": "The Meta Ads learning phase is a period of delivery exploration. Learn what it means, what may reset it and how to make decisions without reacting to every fluctuation.",
-  "content": [
+  id: "meta-ads-learning-phase-explained",
+  slug: "meta-ads-learning-phase-explained",
+  title: "Meta Ads Learning Phase: What It Means and When to Wait",
+  excerpt: "The Meta Ads learning phase is a period of delivery exploration. Learn what it means, what may reset it and how to make decisions without reacting to every fluctuation.",
+  content: [
     "The Meta Ads learning phase is a period when the delivery system explores how to deliver an ad set more effectively toward its optimisation event. During this time, results can fluctuate because the system is still learning which delivery opportunities are more likely to produce the event you selected. The learning status is not a guarantee that a campaign will improve, and it is not a reason to ignore problems with the offer, tracking or audience.",
     "### What happens during the learning phase?",
     "When an ad set launches or undergoes a significant edit, Meta may enter a learning phase while it tests different delivery options. The optimisation event matters: for a lead campaign, the event might be a lead submission; for a sales campaign, it could be a purchase.",
@@ -2071,21 +2071,21 @@ export const BLOG_POSTS: BlogPost[] = [
     "### Further reading",
     "- [Meta for Business: learning phase overview](https://my-mm.facebook.com/business/resources/types-of-advertising)\n- [Meta for Business: paid social best practices](https://ur-pk.facebook.com/business/resources/paid-social-media)"
   ],
-  "date": "November 30, 2026",
-  "author": {
-    "name": "Priyanka D.",
-    "role": "Founder, My DP Digital",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+  date: "November 30, 2026",
+  author: {
+    name: "Priyanka D.",
+    role: "Founder, My DP Digital",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
   },
-  "category": "Paid Ads",
-  "readingTime": "5 min read",
-  "commentsCount": 0,
-  "tags": [
+  category: "Paid Ads",
+  readingTime: "5 min read",
+  commentsCount: 0,
+  tags: [
     "MetaAds",
     "PaidSocial",
     "Optimization"
   ],
-  "isSticky": false,
-  "featuredImgColor": "from-[#00C4FF] to-[#FF2E9A]"
+  isSticky: false,
+  featuredImgColor: "from-[#00C4FF] to-[#FF2E9A]"
 }
 ];
