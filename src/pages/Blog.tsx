@@ -36,6 +36,25 @@ import PageSEO from '../components/PageSEO';
 import { BLOG_POSTS as STATIC_BLOG_POSTS } from '../data/blogPosts';
 import BLOG_SEO_META from '../data/blogSeoMeta.json';
 
+const renderInlineMarkdownLinks = (text: string) => {
+  const parts = text.split(/(\[[^\]]+\]\(https?:\/\/[^\s)]+\))/g);
+  return parts.map((part, index) => {
+    const match = part.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/);
+    if (!match) return part;
+    const external = !match[2].startsWith('https://www.mydpdigital.in/');
+    return (
+      <a
+        key={index}
+        href={match[2]}
+        className="text-[#FF2E9A] underline underline-offset-2 hover:text-[#FF7AC6]"
+        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      >
+        {match[1]}
+      </a>
+    );
+  });
+};
+
 const BLOG_JSON_LD = [
   {
     '@context': 'https://schema.org',
@@ -544,14 +563,14 @@ export const BlogPage: React.FC = () => {
                               <div key={i} className="flex items-start gap-3 text-xs sm:text-sm text-white/90">
                                 <CheckCircle2 size={16} className="text-[#25D366] shrink-0 mt-0.5" />
                                 <div>
-                                  <span>{it.replace(/^[0-9]+\.\s+|\-\s+/, '')}</span>
+                                  <span>{renderInlineMarkdownLinks(it.replace(/^[0-9]+\.\s+|\-\s+/, ''))}</span>
                                 </div>
                               </div>
                             ))}
                           </div>
                         );
                       }
-                      return <p key={pIdx} className="leading-relaxed">{paragraph}</p>;
+                      return <p key={pIdx} className="leading-relaxed">{renderInlineMarkdownLinks(paragraph)}</p>;
                     })}
                   </div>
 
