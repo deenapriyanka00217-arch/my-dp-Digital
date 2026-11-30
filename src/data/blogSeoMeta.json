@@ -154,5 +154,45 @@
   "social-media-management-pricing-chennai": {
     "title": "Social Media Management Pricing in Chennai",
     "description": "Understand what social media management packages may include, from content planning and design to publishing, engagement and performance reporting."
+  },
+  "title-tag-vs-h1-website-seo": {
+    "title": "Title Tag vs H1: What's the Difference?",
+    "description": "Understand the title tag and H1 heading, where each appears, how they should align and how to avoid confusing titles on business website pages."
+  },
+  "seo-keyword-cannibalization-find-fix": {
+    "title": "SEO Keyword Cannibalization: How to Fix It",
+    "description": "Learn how to identify competing URLs, confirm intent overlap and decide whether to differentiate, consolidate, redirect or keep pages in an SEO keyword map."
+  },
+  "technical-seo-audit-checklist-small-business": {
+    "title": "Technical SEO Audit Checklist for Small Websites",
+    "description": "Use this 12-point technical SEO checklist to review crawl access, indexability, URLs, internal links, mobile usability and site health before fixing issues."
+  },
+  "google-ads-campaign-structure-small-business": {
+    "title": "Google Ads Campaign Structure: A Simple Guide",
+    "description": "Learn how to organise Google Ads accounts, campaigns, ad groups, keywords and landing pages around business goals without creating needless complexity."
+  },
+  "email-marketing-metrics-beyond-open-rate": {
+    "title": "Email Marketing Metrics: Beyond Open Rate",
+    "description": "Learn which email marketing metrics to review, how to interpret opens, clicks, delivery, bounces, unsubscribes and conversions, and what to test next."
+  },
+  "google-ads-account-audit-checklist": {
+    "title": "Google Ads Account Audit Checklist: 14 Checks",
+    "description": "Use this 14-point Google Ads account audit to review goals, tracking, budgets, search terms, keywords, locations, ads, landing pages and reporting."
+  },
+  "ga4-channel-grouping-explained": {
+    "title": "GA4 Channel Grouping: How Traffic Is Classified",
+    "description": "Understand GA4 default, session and first-user channel groups, how traffic is classified and when custom channel groups can help reporting."
+  },
+  "website-maintenance-checklist-small-business": {
+    "title": "Website Maintenance Checklist for Small Businesses",
+    "description": "Use a practical website maintenance checklist to review updates, backups, forms, security, links, analytics, renewals and performance throughout the year."
+  },
+  "wordpress-seo-plugin-choose-configure": {
+    "title": "WordPress SEO Plugins: How to Choose One",
+    "description": "Compare the main functions of WordPress SEO plugins, choose one that fits your site and configure titles, sitemaps, schema and basic settings safely."
+  },
+  "meta-ads-learning-phase-explained": {
+    "title": "Meta Ads Learning Phase: What It Means",
+    "description": "Understand the Meta Ads learning phase, what can trigger it, why results fluctuate and how to avoid unnecessary changes while delivery is learning."
   }
 }
