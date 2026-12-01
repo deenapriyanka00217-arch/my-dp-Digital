@@ -1503,27 +1503,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
   {
-    "id": "google-ads-for-ecommerce-stores-guide",
-    "slug": "google-ads-for-ecommerce-stores-guide",
-    "title": "Google Ads for Ecommerce Stores: A Purchase-Focused Checklist",
-    "excerpt": "Ecommerce Google Ads depend on accurate product data, useful product pages, purchase measurement and a campaign structure that fits the store's goals.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "google-ads-for-ecommerce-stores-guide",
+    slug: "google-ads-for-ecommerce-stores-guide",
+    title: "Google Ads for Ecommerce Stores: A Purchase-Focused Checklist",
+    excerpt: "Ecommerce Google Ads depend on accurate product data, useful product pages, purchase measurement and a campaign structure that fits the store's goals.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Paid Ads",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Paid Ads",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "GoogleAds",
       "Ecommerce",
       "PaidAds"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "Google Ads can help an online store reach shoppers searching for products. A campaign should be built around the product catalogue, purchase intent, product-page quality, tracking accuracy, margin and the store's ability to fulfil orders. The setup alone does not guarantee sales or return on ad spend.",
       "### 1. Prepare the store before advertising",
       "Review the product pages and checkout process. Make sure product titles, images, descriptions, availability, pricing, shipping information and return policies are accurate. Check that the checkout works on mobile and that customers can understand how to complete a purchase.",
@@ -1557,27 +1557,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "meta-ads-for-clinics-chennai",
-    "slug": "meta-ads-for-clinics-chennai",
-    "title": "Meta Ads for Clinics: An Appointment-Enquiry Campaign Checklist",
-    "excerpt": "Clinic advertising should focus on clear service information and a responsible appointment-enquiry path. This checklist covers creative, forms, follow-up and policy cautions.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "meta-ads-for-clinics-chennai",
+    slug: "meta-ads-for-clinics-chennai",
+    title: "Meta Ads for Clinics: An Appointment-Enquiry Campaign Checklist",
+    excerpt: "Clinic advertising should focus on clear service information and a responsible appointment-enquiry path. This checklist covers creative, forms, follow-up and policy cautions.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Paid Ads",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Paid Ads",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "MetaAds",
       "Healthcare",
       "PaidAds"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "Facebook and Instagram Ads can help a clinic share service information and direct people to an appointment-enquiry path. The campaign needs accurate claims, responsible messaging, a relevant landing page, privacy-aware data handling and a follow-up process. Ads do not guarantee appointments or clinical outcomes.",
       "### 1. Choose the service and enquiry goal",
       "Decide which service information the campaign will promote and what the next step is. That might be a general appointment enquiry, a consultation request or a call to the clinic.",
@@ -1613,27 +1613,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "featured-snippet-optimization-guide",
-    "slug": "featured-snippet-optimization-guide",
-    "title": "Featured Snippet Optimization: A Practical Content Checklist",
-    "excerpt": "Featured snippets are selected by Google's systems. This checklist helps structure useful answers without promising a snippet or stuffing keywords into headings.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "featured-snippet-optimization-guide",
+    slug: "featured-snippet-optimization-guide",
+    title: "Featured Snippet Optimization: A Practical Content Checklist",
+    excerpt: "Featured snippets are selected by Google's systems. This checklist helps structure useful answers without promising a snippet or stuffing keywords into headings.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "SEO",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "SEO",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "SEO",
       "AEO",
       "FeaturedSnippets"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "Featured snippets are search-result formats that display a page's answer prominently. Website owners cannot manually mark a page as a featured snippet or guarantee that Google will select it. You can, however, make your content clearer, more complete and easier for people and search systems to understand.",
       "### 1. Match the page to one clear question",
       "Before editing, identify the search intent. Is the visitor asking for a definition, a process, a comparison or a list of requirements? A page that tries to answer unrelated questions may be less useful than a focused resource.",
@@ -1669,28 +1669,28 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "voice-search-content-guide",
-    "slug": "voice-search-content-guide",
-    "title": "Voice Search Optimization for Small Business Websites",
-    "excerpt": "Voice-search optimization is best treated as clear, useful content for conversational questions—not a separate ranking trick. Use this practical checklist to improve answers, local facts and mobile usability.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "voice-search-content-guide",
+    slug: "voice-search-content-guide",
+    title: "Voice Search Optimization for Small Business Websites",
+    excerpt: "Voice-search optimization is best treated as clear, useful content for conversational questions—not a separate ranking trick. Use this practical checklist to improve answers, local facts and mobile usability.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "SEO",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "SEO",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "SEO",
       "AEO",
       "VoiceSearch",
       "SmallBusiness"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "Voice search optimization is the practice of making website information easy to understand when people ask conversational questions aloud. It is not a separate magic ranking technique. Businesses can prepare by publishing direct answers, maintaining accurate service information, making pages usable on mobile and matching content to the real questions customers ask.",
       "### What changes when people search by voice?",
       "People may phrase spoken searches as complete questions: “Which website designer is near me?”, “Does this shop deliver?” or “How do I book a consultation?” Those questions still express ordinary search intent. A useful page should answer the question and provide enough context for the visitor to decide what to do next.",
@@ -1725,27 +1725,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "website-design-for-interior-designers-chennai",
-    "slug": "website-design-for-interior-designers-chennai",
-    "title": "Website Design for Interior Designers: Portfolio and Enquiry Guide",
-    "excerpt": "A design-studio website should make the portfolio easy to explore, explain the services and process, and help prospective clients send a useful enquiry.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "website-design-for-interior-designers-chennai",
+    slug: "website-design-for-interior-designers-chennai",
+    title: "Website Design for Interior Designers: Portfolio and Enquiry Guide",
+    excerpt: "A design-studio website should make the portfolio easy to explore, explain the services and process, and help prospective clients send a useful enquiry.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Web Design",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Web Design",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "WebDesign",
       "InteriorDesign",
       "Portfolio"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "An interior-design website should help prospective clients understand the studio's style, services, process and project fit. The portfolio needs to be easy to browse, while the enquiry path should collect enough information to begin a conversation without making the form unnecessarily difficult.",
       "### 1. Start with a clear positioning statement",
       "The homepage should explain what the studio does, the type of projects it handles and the areas it serves. Avoid vague slogans that do not help visitors understand the work.",
@@ -1783,27 +1783,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "google-ads-for-coaching-centres-chennai",
-    "slug": "google-ads-for-coaching-centres-chennai",
-    "title": "Google Ads for Coaching Centres: An Admission-Enquiry Campaign Plan",
-    "excerpt": "A coaching-centre Google Ads campaign should connect course-specific searches to a clear admission enquiry page, accurate tracking and a follow-up process.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "google-ads-for-coaching-centres-chennai",
+    slug: "google-ads-for-coaching-centres-chennai",
+    title: "Google Ads for Coaching Centres: An Admission-Enquiry Campaign Plan",
+    excerpt: "A coaching-centre Google Ads campaign should connect course-specific searches to a clear admission enquiry page, accurate tracking and a follow-up process.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Paid Ads",
-    "readingTime": "5 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Paid Ads",
+    readingTime: "5 min read",
+    commentsCount: 0,
+    tags: [
       "GoogleAds",
       "Education",
       "PaidAds"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "Google Ads can help a coaching centre reach people actively searching for a course, tuition, exam preparation or a demo class. The campaign should be built around the institute's actual courses, admission dates, service area, enquiry process and ability to follow up. A campaign structure alone does not guarantee leads or admissions.",
       "### 1. Start with one admission goal",
       "Before choosing campaign settings, define the outcome. A centre might want enquiries for a specific entrance-exam course, a new batch, a weekend class or a demo session. Keep the goal narrow enough to measure.",
@@ -1840,27 +1840,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "website-design-for-manufacturers-guide",
-    "slug": "website-design-for-manufacturers-guide",
-    "title": "Website Design for Manufacturers: A B2B Website Checklist",
-    "excerpt": "A manufacturing website should help buyers find products, specifications, applications and the right enquiry path—not just display a company logo and brochure.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "website-design-for-manufacturers-guide",
+    slug: "website-design-for-manufacturers-guide",
+    title: "Website Design for Manufacturers: A B2B Website Checklist",
+    excerpt: "A manufacturing website should help buyers find products, specifications, applications and the right enquiry path—not just display a company logo and brochure.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Web Design",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Web Design",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "WebDesign",
       "B2B",
       "Manufacturing"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "A manufacturing website should help buyers, distributors and procurement teams understand the company's products, capabilities, applications and next step. The website needs clear product information, technical documents where appropriate, useful navigation and an enquiry path that can route requests to the right team.",
       "### 1. Define the website's business purpose",
       "Decide whether the website is primarily for product discovery, technical information, distributor enquiries, quote requests, recruitment or another business goal. The structure should reflect the audience and the company's actual capabilities.",
@@ -1898,27 +1898,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "meta-ads-for-jewellery-stores-chennai",
-    "slug": "meta-ads-for-jewellery-stores-chennai",
-    "title": "Meta Ads for Jewellery Stores: A Catalog and Creative Checklist",
-    "excerpt": "Jewellery campaigns need accurate product data, clear creative, a relevant purchase or enquiry path and a careful review of offers and tracking.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "meta-ads-for-jewellery-stores-chennai",
+    slug: "meta-ads-for-jewellery-stores-chennai",
+    title: "Meta Ads for Jewellery Stores: A Catalog and Creative Checklist",
+    excerpt: "Jewellery campaigns need accurate product data, clear creative, a relevant purchase or enquiry path and a careful review of offers and tracking.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Paid Ads",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Paid Ads",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "MetaAds",
       "Jewellery",
       "Retail"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "Facebook and Instagram Ads can help a jewellery store showcase products, collections and store information to people who may be interested in shopping. Campaigns should be built around accurate product data, creative quality, the store's sales path and reliable measurement—not unsupported claims or guaranteed sales.",
       "### 1. Define the campaign goal",
       "Decide whether the campaign is intended to drive online purchases, product enquiries, catalogue browsing or visits to a store. The goal determines the creative, landing page, campaign settings and measurement.",
@@ -1954,27 +1954,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "google-ads-for-interior-designers-chennai",
-    "slug": "google-ads-for-interior-designers-chennai",
-    "title": "Google Ads for Interior Designers: A Lead-Generation Checklist",
-    "excerpt": "Interior-design campaigns need a clear service match, portfolio proof, project qualification and reliable enquiry tracking before budget is scaled.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "google-ads-for-interior-designers-chennai",
+    slug: "google-ads-for-interior-designers-chennai",
+    title: "Google Ads for Interior Designers: A Lead-Generation Checklist",
+    excerpt: "Interior-design campaigns need a clear service match, portfolio proof, project qualification and reliable enquiry tracking before budget is scaled.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Paid Ads",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Paid Ads",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "GoogleAds",
       "InteriorDesign",
       "PaidAds"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "Google Ads can help an interior-design studio reach people searching for design services, renovation planning, modular interiors or a particular room project. A useful campaign connects the search intent to a relevant service page, a portfolio that demonstrates the studio's work and an enquiry process that captures the right project details.",
       "### 1. Define the project type",
       "Do not begin with a broad keyword list. Decide which work the studio wants to attract: full-home interiors, kitchen design, renovation, commercial interiors, space planning or another real service. The campaign should reflect the studio's capacity and portfolio.",
@@ -2009,27 +2009,27 @@ export const BLOG_POSTS: BlogPost[] = [
     ]
   },
   {
-    "id": "website-conversion-rate-benchmark-guide",
-    "slug": "website-conversion-rate-benchmark-guide",
-    "title": "Website Conversion Rate: How to Measure and Improve It",
-    "excerpt": "There is no universal website conversion-rate benchmark. Define the action and denominator, segment the data, then improve the page and enquiry path systematically.",
-    "date": "December 1, 2026",
-    "author": {
-      "name": "Priyanka D.",
-      "role": "Founder, My DP Digital",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    id: "website-conversion-rate-benchmark-guide",
+    slug: "website-conversion-rate-benchmark-guide",
+    title: "Website Conversion Rate: How to Measure and Improve It",
+    excerpt: "There is no universal website conversion-rate benchmark. Define the action and denominator, segment the data, then improve the page and enquiry path systematically.",
+    date: "December 1, 2026",
+    author: {
+      name: "Priyanka D.",
+      role: "Founder, My DP Digital",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
     },
-    "category": "Digital Marketing",
-    "readingTime": "4 min read",
-    "commentsCount": 0,
-    "tags": [
+    category: "Digital Marketing",
+    readingTime: "4 min read",
+    commentsCount: 0,
+    tags: [
       "DigitalMarketing",
       "Measurement",
       "ConversionOptimization"
     ],
-    "isSticky": false,
-    "featuredImgColor": "from-[#FFB700] to-[#FF2E9A]",
-    "content": [
+    isSticky: false,
+    featuredImgColor: "from-[#FFB700] to-[#FF2E9A]",
+    content: [
       "A website conversion rate is the percentage of visitors or sessions that complete a defined action. The useful rate depends on what you count as a conversion, the denominator you use, the audience, the traffic source and the business model. There is no single conversion-rate number that is good for every website.",
       "### 1. Define the conversion before calculating the rate",
       "A conversion is a valuable action you choose to measure. For a service business, it might be a submitted enquiry form, a booked consultation or a qualified phone call. For an online shop, it might be a completed purchase.",
