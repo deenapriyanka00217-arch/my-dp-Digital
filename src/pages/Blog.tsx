@@ -112,6 +112,27 @@ const ARCHIVE_MONTHS = [
   { month: 'April 2026', count: 15 },
 ];
 
+const renderInlineLinks = (text: string) => {
+  const linkRegex = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+  const nodes: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  let key = 0;
+
+  while ((match = linkRegex.exec(text)) !== null) {
+    if (match.index > lastIndex) nodes.push(text.slice(lastIndex, match.index));
+    nodes.push(
+      <a key={key++} href={match[2]} className="text-[#25D366] underline underline-offset-4 hover:text-white">
+        {match[1]}
+      </a>
+    );
+    lastIndex = linkRegex.lastIndex;
+  }
+
+  if (lastIndex < text.length) nodes.push(text.slice(lastIndex));
+  return nodes;
+};
+
 export const BlogPage: React.FC = () => {
   // Real, static post content — committed to the repo so every visitor and
   // every search engine sees the exact same thing (see src/data/blogPosts.ts).
@@ -551,7 +572,7 @@ export const BlogPage: React.FC = () => {
                           </div>
                         );
                       }
-                      return <p key={pIdx} className="leading-relaxed">{paragraph}</p>;
+                      return <p key={pIdx} className="leading-relaxed">{renderInlineLinks(paragraph)}</p>;
                     })}
                   </div>
 

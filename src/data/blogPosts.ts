@@ -1502,4 +1502,411 @@ export const BLOG_POSTS: BlogPost[] = [
       "If you're currently paying for social media management and aren't sure what you're actually getting for it, reach us at +91 81483 20217 or deenapriyanka00217@gmail.com for an honest comparison.",
     ],
   },
+  {
+    id: "law-firm-website-design-chennai-client-enquiry-checklist",
+    slug: "law-firm-website-design-chennai-client-enquiry-checklist",
+    title: "Law Firm Website Design in Chennai: A Practical Client-Enquiry Checklist",
+    excerpt: "A law firm website should help prospective clients understand the practice, find relevant legal services and make an appropriate enquiry without making unsupported promises.",
+    "content": [
+      "A law firm website has a different job from a general business brochure. Visitors may be trying to understand whether a firm handles a particular type of matter, who they can contact and what information they should prepare before speaking to a lawyer. The website should make those details easy to find while respecting professional and legal advertising requirements.",
+      "### Start with practice areas, not a long list of legal terms",
+      "Organise the website around the services the firm genuinely provides. Depending on the practice, this may include civil matters, property documentation, family matters, business advisory or other areas. Use plain-language summaries so a visitor can understand the scope without interpreting a wall of legal jargon.",
+      "Do not publish a practice area merely because it attracts searches. The firm should be able to handle the work and keep the page accurate.",
+      "### Introduce the lawyers clearly",
+      "A profile can explain a lawyer's role, qualifications and relevant professional background. Use approved, current information and obtain consent before publishing photographs or personal details. Avoid unverified claims such as guaranteed outcomes, success rates or superiority over other practitioners.",
+      "### Make the enquiry process appropriate",
+      "A contact form should ask only for information needed to route the enquiry, such as name, preferred contact method and a broad matter category. Do not encourage visitors to submit confidential case documents or sensitive details through an unsecured general form. Explain that submitting a form does not create an attorney-client relationship unless the firm's process says otherwise.",
+      "Provide working phone, email and office details where the firm is authorised to publish them. Test every contact route on mobile.",
+      "### Build trust through useful information",
+      "A short FAQ can explain appointment procedures, office hours, consultation steps and the documents a visitor may need to bring. It should not replace legal advice or give a definitive answer to a person's individual circumstances. Add a clear disclaimer where appropriate and have the firm's responsible lawyer review public content.",
+      "### Design for accessibility and mobile use",
+      "Use readable text, clear headings, keyboard-friendly navigation, descriptive link labels and visible focus states. Keep the main contact action easy to locate without covering content with sticky elements.",
+      "### Pre-launch checklist",
+      "- Practice-area pages reflect services the firm actually provides.\n- Lawyer profiles and credentials are approved and current.\n- Contact details and enquiry delivery have been tested.\n- Forms avoid unnecessary confidential information.\n- Disclaimers and public copy receive professional review.\n- Mobile layout, accessibility and page titles are checked.",
+      "A well-planned site helps visitors understand the firm and take a sensible next step. It cannot promise a legal result or replace a conversation with a qualified lawyer.",
+      "For website planning, explore [My DP Digital's website design and development service](https://www.mydpdigital.in/services/web-design-development) or [contact the team](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Law"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "home-service-business-website-design-service-areas-quotes-trust",
+    slug: "home-service-business-website-design-service-areas-quotes-trust",
+    title: "Home Service Business Website Design: Service Areas, Quotes and Trust",
+    excerpt: "A home-service website should explain what the business does, where it works and how a customer can request a quote.",
+    "content": [
+      "For a home-service business, the website should help a customer decide whether the company handles the job and serves the customer's area. Whether the business provides electrical work, plumbing, appliance repair, cleaning or another service, clear information is more useful than a long list of generic promises.",
+      "### Describe each service clearly",
+      "Create a page or section for the main services the company actually provides. Explain the type of work, common situations where customers may need it and any limitations. Do not imply that the business handles emergency work, specialised equipment or regulated jobs unless it is properly equipped and authorised to do so.",
+      "### Be precise about service areas",
+      "List the locations the team currently covers. If availability depends on technician schedules, travel distance or job type, say so. Keep the list manageable and accurate rather than adding every nearby locality as a separate doorway page.",
+      "### Make quote requests useful",
+      "A quote form can ask for the service category, broad job description, location and preferred contact method. Avoid asking for unnecessary personal details. If customers need to send photos, provide a secure and appropriate method rather than encouraging them to share sensitive images in a public form.",
+      "State whether a quote is free, paid or subject to inspection only when the business has confirmed that policy. A form submission should be described as a request, not a confirmed appointment.",
+      "### Show genuine trust information",
+      "Display accurate business contact details, operating hours and real photographs of the team or completed work where permission is available. Explain warranties or guarantees only when written terms exist. Avoid invented customer reviews and unsupported claims such as fastest or number one.",
+      "### Improve the mobile contact path",
+      "Customers may visit the website while trying to solve an immediate problem. Make phone and WhatsApp links easy to find, but ensure that they open the correct business contact. Test forms and notifications so enquiries reach someone who can respond.",
+      "### Website checklist",
+      "- Services and exclusions are explained.\n- Service-area coverage is accurate.\n- Quote form asks for relevant information only.\n- Contact links and enquiry delivery are tested.\n- Photos and guarantees are genuine and approved.\n- Mobile navigation and accessibility are checked.",
+      "A straightforward website can help a local service business receive better-contextualised enquiries and reduce avoidable back-and-forth.",
+      "Explore [My DP Digital's website design service](https://www.mydpdigital.in/services/web-design-development) or [contact us](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Plumbers"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "salon-website-design-chennai-services-pricing-booking",
+    slug: "salon-website-design-chennai-services-pricing-booking",
+    title: "Salon Website Design in Chennai: Services, Pricing and Online Booking",
+    excerpt: "A salon website should make it simple to compare services, understand indicative pricing and request an appointment from a phone.",
+    "content": [
+      "A salon's website should answer a few practical questions quickly: What services are available? Where is the salon? What does a service cost? How can a customer request an appointment? If visitors need to search social posts or send several messages just to find these details, the website is not doing enough.",
+      "### Organise the service menu",
+      "Group services into clear categories such as hair, skin, grooming, bridal or packages only when the salon genuinely offers them. Each service description should explain what is included and, where useful, how long it usually takes. Avoid vague labels that make customers guess what they are booking.",
+      "If prices vary by hair length, product, stylist or consultation, explain the basis for the variation. A transparent starting range is more useful than a price that hides important conditions.",
+      "### Show real work and staff information",
+      "Use original photographs with permission. A gallery can show the salon environment, examples of work and the experience customers can expect. Do not use stock photos as if they were completed salon work. Staff profiles should be accurate and approved by the people featured.",
+      "### Make appointment requests easy",
+      "A booking flow should let customers choose a service, preferred date and contact method. If the salon confirms appointments manually, say that the request is pending confirmation. Do not show a booking as confirmed until the salon has accepted it.",
+      "A WhatsApp button can support quick questions, but it should not be the only contact route. Add a phone number, location and opening hours, and test all links on mobile.",
+      "### Help customers find the salon",
+      "Display the correct address, map link, parking or landmark guidance where accurate, and consistent opening hours. If the business has more than one branch, give each location its own accurate details rather than mixing addresses.",
+      "### Mobile design matters",
+      "Many customers will view the site on a phone. Keep the service menu readable, compress large gallery images, make buttons easy to tap and avoid pop-ups that block the page. Use descriptive page titles and headings that match the visible content.",
+      "### Salon website launch checklist",
+      "- Service categories and inclusions are clear.\n- Prices or price conditions are transparent.\n- Gallery images are genuine and approved.\n- Booking requests have a clear confirmation process.\n- Branch details, hours and contact links are accurate.\n- The site works on mobile and loads without unnecessary clutter.",
+      "A useful salon website does not need complicated features. It needs accurate information and a smooth path from browsing to appointment request.",
+      "Explore [My DP Digital's website design service](https://www.mydpdigital.in/services/web-design-development) or [contact us](https://www.mydpdigital.in/contact) to discuss a salon website."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Salon"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "architect-website-design-chennai-portfolio-projects-enquiries",
+    slug: "architect-website-design-chennai-portfolio-projects-enquiries",
+    title: "Architect Website Design in Chennai: Portfolio, Projects and Enquiries",
+    excerpt: "An architecture website should present completed work clearly, explain the studio's services and help prospective clients start a relevant conversation.",
+    "content": [
+      "An architecture website is often judged through its project portfolio. Visitors want to see the studio's design approach, understand the types of projects it takes on and learn how to discuss a new requirement. The website should make that exploration easy while representing each project accurately.",
+      "### Curate projects instead of uploading everything",
+      "Choose projects that demonstrate the studio's actual work and range. A project page can include the project type, broad location where approved, design brief, scope, selected images and the studio's role. Do not imply that the firm designed or delivered work completed by another organisation.",
+      "Get permission for client names, site photographs and project details. If a project is confidential, use an anonymised description or leave it out.",
+      "### Explain services and project stages",
+      "Describe the services the practice provides, such as concept design, planning, interior architecture, documentation or project coordination only where those services are genuinely offered. Explain the typical stages at a high level and clarify that the exact scope depends on the project.",
+      "Avoid presenting a generic timeline or fee as a guarantee. A building project can depend on approvals, site conditions, client decisions and specialist consultants.",
+      "### Make the portfolio usable",
+      "Use optimised images with meaningful captions and alt text. Large architectural photographs can slow down a page, so choose suitable formats and dimensions. Provide a simple way to browse projects without forcing visitors through an elaborate animation.",
+      "### Qualify new enquiries",
+      "A project enquiry form may ask for project type, approximate location, site status, broad scope and preferred contact details. Explain what happens after submission and avoid requesting confidential drawings or documents through an unsecured general form.",
+      "### Build a professional, accessible experience",
+      "Use consistent typography, clear navigation and enough contrast. Ensure the portfolio works on mobile and that visitors can contact the studio without hunting through the footer.",
+      "### Launch checklist",
+      "- Project images and credits are approved.\n- The studio's role in each project is accurately described.\n- Services and process reflect the actual practice.\n- Enquiry form captures useful project context.\n- Images are optimised and accessible.\n- Mobile navigation and contact routes are tested.",
+      "A carefully curated portfolio gives prospective clients a clearer understanding of the studio's work and helps the first conversation begin with useful context.",
+      "Explore [My DP Digital's website design service](https://www.mydpdigital.in/services/web-design-development) or [contact the team](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "2 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Architects"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "school-website-design-chennai-admissions-checklist",
+    slug: "school-website-design-chennai-admissions-checklist",
+    title: "School Website Design in Chennai: An Admissions-Ready Website Checklist",
+    excerpt: "A school website should help parents understand the institution, find current admissions information and contact the right office.",
+    "content": [
+      "Parents often visit a school website before calling or visiting the campus. They want to understand the school's approach, classes offered, admission process, facilities and contact details. A useful website answers these questions clearly and keeps important information current.",
+      "### Give the main pages a clear structure",
+      "A school website commonly needs an overview, about page, curriculum or academic approach, admissions, facilities, activities, contact details and policy information. The exact structure should reflect the school's actual programmes and responsibilities. Avoid adding pages simply to increase the menu size.",
+      "### Make admissions information easy to find",
+      "Explain which classes are accepting applications, the steps involved, documents required, important dates and the correct office contact. Dates and fee details can change, so assign someone to review them regularly. If fees are shared only during an official enquiry, explain that process rather than displaying outdated numbers.",
+      "An admissions enquiry form should ask for only the details the school needs to respond. Be especially careful with information about children. Collect personal data only for a clear purpose, provide an appropriate privacy notice and restrict access to submitted enquiries.",
+      "### Present facilities and activities accurately",
+      "Use original photographs with permission and captions that describe what is shown. Explain facilities in practical terms. Do not publish a facility, accreditation, affiliation or result claim unless the school can verify it and is authorised to use it.",
+      "### Help parents find the right contact",
+      "Different enquiries may belong to admissions, administration or transport. Show the correct contact route and office hours. A phone link and map link should work on mobile. If the school has multiple campuses, keep each campus address and contact information distinct.",
+      "### Keep the website accessible",
+      "Use readable text, descriptive headings, sufficient contrast, keyboard navigation and meaningful image alternatives. Parents may use different devices and assistive technologies, so accessibility should be considered from the beginning rather than added at the end.",
+      "### Pre-launch checklist",
+      "- Admissions steps and current dates are verified.\n- Curriculum and facilities match the school's real offering.\n- Photos and student information have appropriate permissions.\n- Forms collect only necessary information and reach the correct office.\n- Campus details and contact links are accurate.\n- Mobile layout, accessibility and page metadata are checked.",
+      "A school website should be a reliable information point for parents, not a collection of promotional claims. Keep the content useful, current and easy to navigate.",
+      "For a school website project, review [My DP Digital's website design service](https://www.mydpdigital.in/services/web-design-development) or [contact the team](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "School"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "logistics-company-website-design-services-coverage-quote-requests",
+    slug: "logistics-company-website-design-services-coverage-quote-requests",
+    title: "Logistics Company Website Design: Services, Coverage and Quote Requests",
+    excerpt: "A logistics website should help business customers understand service coverage, shipment options and how to request a suitable quotation.",
+    "content": [
+      "A logistics or transport website needs to communicate operational details clearly. Business customers may want to know which routes are served, what shipment types are accepted, how quotations work and whom to contact. A generic homepage with a phone number is rarely enough for a complex service.",
+      "### Explain the services the company actually provides",
+      "Separate services such as local delivery, regional transport, freight forwarding, warehousing or specialised handling only when the business genuinely offers them. Each service page should describe the intended customer, shipment types, operating limits and how to request more information.",
+      "Avoid broad claims such as nationwide coverage or guaranteed delivery times unless they are accurate, documented and consistently achievable.",
+      "### Describe service coverage carefully",
+      "List the cities, regions, routes or facilities the company currently serves. If coverage depends on shipment type, capacity or schedule, explain that. Keep location information current and avoid publishing a long list of places that the company cannot reliably serve.",
+      "### Build a useful quote request form",
+      "A B2B quote form may need origin, destination, shipment category, approximate weight or dimensions, timing and business contact details. Ask only for what is needed to assess the request. Explain that a submitted form is a quotation enquiry, not a confirmed shipment booking.",
+      "If the company uses a tracking portal, link to the real portal and explain what information customers need. Do not create a tracking interface that only looks functional.",
+      "### Show operational proof responsibly",
+      "Use genuine facility, fleet or team photographs where permitted. Explain certifications, insurance, handling capabilities or industry experience only when they can be verified. A clear process description can be more useful than unsupported claims about being the fastest or largest provider.",
+      "### Make contact routes reliable",
+      "Display the correct office details, business hours and escalation route. Test email, phone and enquiry delivery. If the company operates several branches, distinguish the addresses and responsibilities of each location.",
+      "### Pre-launch checklist",
+      "- Service descriptions match current operations.\n- Coverage areas and route details are accurate.\n- Quote form requests relevant shipment information.\n- Tracking links lead to a real customer system.\n- Certifications and capability claims are verified.\n- Contact details and mobile layout have been tested.",
+      "A good logistics website helps procurement teams understand whether the provider may fit their requirements and makes the next conversation straightforward.",
+      "For website planning, visit [My DP Digital's website development service](https://www.mydpdigital.in/services/web-design-development) or [contact the team](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Transport"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "real-estate-website-design-chennai-property-listings-enquiries",
+    slug: "real-estate-website-design-chennai-property-listings-enquiries",
+    title: "Real Estate Agency Website Design in Chennai: Listings and Enquiries",
+    excerpt: "A real estate website should make property details easy to compare and help buyers or tenants contact the responsible agent.",
+    "content": [
+      "A real estate website is useful when visitors can understand what is available, where a property is located and how to request more information. A collection of attractive photos without accurate listing details can create confusion and unnecessary enquiries.",
+      "### Structure listings around useful details",
+      "A property page should show the information the agency is authorised to publish: property type, area, location, size, price or price range where approved, key features and availability status. State when information was last checked if listings change frequently.",
+      "Do not publish a property as available after it has been sold, rented or withdrawn. Create a clear process for agents to update or remove outdated listings.",
+      "### Use location information responsibly",
+      "Provide meaningful neighbourhood or locality context, but avoid publishing private owner details or sensitive location information. Map pins should be accurate and should not expose a property's exact location if the seller or owner has requested discretion.",
+      "### Make enquiries specific",
+      "A property enquiry form can capture the listing reference, visitor name, preferred contact method and a question. This helps the agent understand which property the visitor is asking about. Do not label an enquiry as a confirmed viewing until the agent has arranged it.",
+      "### Introduce the agency and its process",
+      "Explain the types of property the agency handles and the areas it genuinely serves. Agent profiles, office details and a clear process can help visitors understand who will respond. Use only verified claims about experience, registrations, awards or transaction history.",
+      "### Make search and filtering practical",
+      "If the agency has many listings, filters for locality, property type and budget may help. Keep filters usable on mobile and make sure each listing remains accessible to search engines through a crawlable page. Avoid creating hundreds of near-identical location pages with no unique value.",
+      "### Real estate website checklist",
+      "- Listings are current and have clear reference details.\n- Prices, areas and features are verified before publication.\n- Map and locality information respect privacy.\n- Enquiries identify the relevant property.\n- Agent and agency details are accurate.\n- Filters and listing pages work on mobile.",
+      "A reliable property website supports better-informed conversations. It should not promise appreciation, rental returns or legal status unless those claims are properly substantiated.",
+      "For a real estate website project, explore [My DP Digital's website design service](https://www.mydpdigital.in/services/web-design-development) or [contact the team](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Real"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "gym-website-design-chennai-memberships-timetables-trial-enquiries",
+    slug: "gym-website-design-chennai-memberships-timetables-trial-enquiries",
+    title: "Gym Website Design in Chennai: Memberships, Timetables and Trial Enquiries",
+    excerpt: "A gym website should explain membership options, training facilities and class schedules while making it easy to request a visit or trial.",
+    "content": [
+      "People comparing gyms usually want practical information before they visit. They may check location, opening hours, equipment, group classes, coaching options and membership terms. A gym website should answer those questions without forcing every visitor to call for basic details.",
+      "### Explain the membership options",
+      "Present the plans the gym actually offers and state what each includes. If fees depend on duration, coaching, access hours or promotions, explain the difference. Avoid displaying an old offer as if it is still available. Make cancellation, renewal and any important conditions easy to find.",
+      "### Publish a clear class timetable",
+      "If the gym runs group sessions, show the current schedule, class level and booking process. Assign someone to update changes. If a timetable is subject to change, label it accordingly and provide a reliable contact route.",
+      "### Introduce trainers and facilities accurately",
+      "Trainer profiles can include approved qualifications, specialities and experience. Do not imply a trainer holds a certification unless it is verified. Use real photographs of the gym and equipment, and ensure that any images of members have appropriate permission.",
+      "### Make trial and visit requests simple",
+      "A trial enquiry form can ask for name, contact details, preferred time and the type of training the visitor is interested in. State whether the request is subject to confirmation. A map link and accurate opening hours help visitors plan a visit.",
+      "### Design for mobile visitors",
+      "Make the membership information, timetable and contact button easy to use on a phone. Avoid forcing visitors to download a PDF for every important detail. Use readable text, descriptive headings and compressed images.",
+      "### Measure meaningful actions",
+      "Track form submissions separately from button clicks. A click on a WhatsApp link is not proof that a person attended a trial or joined the gym. If analytics is installed, verify that the intended events are actually received before reporting them.",
+      "### Gym website checklist",
+      "- Membership inclusions and conditions are current.\n- Timetables and opening hours are accurate.\n- Trainer credentials and images are approved.\n- Trial requests have a clear confirmation process.\n- Location and contact links work on mobile.\n- Enquiry submissions are tracked separately from clicks.",
+      "A useful gym website helps potential members decide whether the facility suits their needs and makes it easy to arrange a visit.",
+      "Explore [My DP Digital's website design service](https://www.mydpdigital.in/services/web-design-development) or [contact us](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Gym"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "multi-location-business-website-design-unique-location-pages",
+    slug: "multi-location-business-website-design-unique-location-pages",
+    title: "How to Design a Website for a Multi-Location Business Without Duplicate Pages",
+    excerpt: "A multi-location website should make each branch easy to find without publishing repetitive pages that add little value.",
+    "content": [
+      "A business with several branches needs a website structure that helps customers find the right location. The challenge is to provide useful local information without creating many pages that repeat the same paragraphs and differ only by place name.",
+      "### Create one clear location directory",
+      "A location directory can list each branch with its address, phone number, opening hours and a link to its own page. Make the directory easy to scan and ensure the information matches what the business currently operates.",
+      "If the business has only a few branches, a well-organised page may be enough. The site does not need a complex location system just because it has more than one address.",
+      "### Give each branch page a real purpose",
+      "A separate page is useful when a branch has distinct information customers need: different services, opening hours, facilities, accessibility details, contact methods or local directions. Add original details that help someone decide whether that branch is suitable.",
+      "Do not create near-identical pages for every neighbourhood when the business has no meaningful presence or unique information there. Repeating the same copy with a swapped location name can confuse visitors and search engines.",
+      "### Keep branch information consistent",
+      "Use a consistent format for the business name, address and phone number. Give each branch its correct map link and opening hours. If a branch closes or moves, update the website and other customer-facing listings promptly.",
+      "### Design the enquiry path around the selected branch",
+      "When a visitor chooses a location, carry that choice into the enquiry form where possible. The customer should not have to explain which branch they mean after submitting a request. Make it clear if a central team handles all enquiries.",
+      "### Consider accessibility and mobile navigation",
+      "A location selector should be keyboard-accessible and easy to use on a phone. Avoid map-only navigation; provide readable addresses and text links as well. Ensure that each location page has a descriptive title and one clear main heading.",
+      "### Multi-location website checklist",
+      "- Every listed branch is real and currently operating.\n- Branch details and hours are accurate.\n- Separate pages contain genuinely useful unique information.\n- Visitors can choose the correct branch before enquiring.\n- Address details are readable without relying on a map.\n- Old or closed locations are updated promptly.",
+      "The right structure depends on the number of branches and how different their customer information is. Start with the simplest structure that gives customers what they need.",
+      "For a website structure review, explore [My DP Digital's website design service](https://www.mydpdigital.in/services/web-design-development) or [contact us](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Retailers"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  },
+  {
+    id: "travel-agency-website-design-packages-enquiry-journey",
+    slug: "travel-agency-website-design-packages-enquiry-journey",
+    title: "Travel Agency Website Design: Build Clear Packages and Enquiry Journeys",
+    excerpt: "A travel website should help customers compare trip details and understand what is included before they request a quote or booking.",
+    "content": [
+      "A travel agency website should make trip information easier to compare. Visitors need to understand destinations, travel dates, inclusions, exclusions, booking conditions and how to ask a question. Attractive destination photographs can help, but they cannot replace accurate package information.",
+      "### Build useful destination and package pages",
+      "Start with the destinations and trip types the agency actually sells. A package page should explain the itinerary, duration, travel dates or availability, inclusions, exclusions, accommodation assumptions and relevant conditions. If the itinerary is indicative and may change, say so clearly.",
+      "Avoid copying generic destination descriptions that do not help customers make a decision. Add practical information such as the intended traveller, pace, transport arrangements and what customers should confirm before paying.",
+      "### Explain the enquiry and booking process",
+      "A quote form can ask for destination, approximate dates, number of travellers and a preferred contact method. Make optional fields optional. If a customer is only requesting a quote, do not label the action as a confirmed booking.",
+      "Explain what happens after submission and how the agency follows up. If payments are accepted online, use a trusted payment provider and publish clear cancellation, refund and booking terms.",
+      "### Use photos responsibly",
+      "Use images the agency owns, has licensed or is otherwise permitted to publish. Do not imply that a hotel, vehicle or attraction is included in a package unless it is. Add meaningful alt text for informative images and keep decorative images from overwhelming the page.",
+      "### Make trust and support visible",
+      "Show the agency's legal business details and contact information where required. Explain support hours and how travellers can reach the team before and after booking. Reviews or testimonials should be genuine, permissioned and accurately represented.",
+      "### Design for mobile planning",
+      "Many visitors research trips on phones. Make itineraries readable, keep enquiry buttons easy to find and avoid large files that slow the page. Use clear headings and links so visitors can compare package details without losing their place.",
+      "### Launch checklist",
+      "- Each package has current, accurate details.\n- Inclusions, exclusions and conditions are visible.\n- Quote requests are not confused with confirmed bookings.\n- Payment, cancellation and refund information is clear.\n- Images are licensed and accurately captioned.\n- Mobile forms and contact links have been tested.",
+      "The goal is not to make every visitor book immediately. It is to give people enough reliable information to make a confident enquiry.",
+      "Explore [My DP Digital's website design and development service](https://www.mydpdigital.in/services/web-design-development) or [contact us](https://www.mydpdigital.in/contact)."
+    ],
+    "date": "December 20, 2026",
+    "author": {
+      "name": "Priyanka D.",
+      "role": "Founder, My DP Digital",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+    },
+    "category": "Web Design",
+    "readingTime": "3 min read",
+    "commentsCount": 0,
+    "tags": [
+      "Chennai",
+      "WebsiteDesign",
+      "SmallBusiness",
+      "Travel"
+    ],
+    "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
+  }
 ];
