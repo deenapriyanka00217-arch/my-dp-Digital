@@ -1503,10 +1503,10 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
   {
-    "id": "law-firm-website-design-chennai-client-enquiry-checklist",
-    "slug": "law-firm-website-design-chennai-client-enquiry-checklist",
-    "title": "Law Firm Website Design in Chennai: A Practical Client-Enquiry Checklist",
-    "excerpt": "A law firm website should help prospective clients understand the practice, find relevant legal services and make an appropriate enquiry without making unsupported promises.",
+    id: "law-firm-website-design-chennai-client-enquiry-checklist",
+    slug: "law-firm-website-design-chennai-client-enquiry-checklist",
+    title: "Law Firm Website Design in Chennai: A Practical Client-Enquiry Checklist",
+    excerpt: "A law firm website should help prospective clients understand the practice, find relevant legal services and make an appropriate enquiry without making unsupported promises.",
     "content": [
       "A law firm website has a different job from a general business brochure. Visitors may be trying to understand whether a firm handles a particular type of matter, who they can contact and what information they should prepare before speaking to a lawyer. The website should make those details easy to find while respecting professional and legal advertising requirements.",
       "### Start with practice areas, not a long list of legal terms",
@@ -1544,10 +1544,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "home-service-business-website-design-service-areas-quotes-trust",
-    "slug": "home-service-business-website-design-service-areas-quotes-trust",
-    "title": "Home Service Business Website Design: Service Areas, Quotes and Trust",
-    "excerpt": "A home-service website should explain what the business does, where it works and how a customer can request a quote.",
+    id: "home-service-business-website-design-service-areas-quotes-trust",
+    slug: "home-service-business-website-design-service-areas-quotes-trust",
+    title: "Home Service Business Website Design: Service Areas, Quotes and Trust",
+    excerpt: "A home-service website should explain what the business does, where it works and how a customer can request a quote.",
     "content": [
       "For a home-service business, the website should help a customer decide whether the company handles the job and serves the customer's area. Whether the business provides electrical work, plumbing, appliance repair, cleaning or another service, clear information is more useful than a long list of generic promises.",
       "### Describe each service clearly",
@@ -1584,10 +1584,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "salon-website-design-chennai-services-pricing-booking",
-    "slug": "salon-website-design-chennai-services-pricing-booking",
-    "title": "Salon Website Design in Chennai: Services, Pricing and Online Booking",
-    "excerpt": "A salon website should make it simple to compare services, understand indicative pricing and request an appointment from a phone.",
+    id: "salon-website-design-chennai-services-pricing-booking",
+    slug: "salon-website-design-chennai-services-pricing-booking",
+    title: "Salon Website Design in Chennai: Services, Pricing and Online Booking",
+    excerpt: "A salon website should make it simple to compare services, understand indicative pricing and request an appointment from a phone.",
     "content": [
       "A salon's website should answer a few practical questions quickly: What services are available? Where is the salon? What does a service cost? How can a customer request an appointment? If visitors need to search social posts or send several messages just to find these details, the website is not doing enough.",
       "### Organise the service menu",
@@ -1625,10 +1625,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "architect-website-design-chennai-portfolio-projects-enquiries",
-    "slug": "architect-website-design-chennai-portfolio-projects-enquiries",
-    "title": "Architect Website Design in Chennai: Portfolio, Projects and Enquiries",
-    "excerpt": "An architecture website should present completed work clearly, explain the studio's services and help prospective clients start a relevant conversation.",
+    id: "architect-website-design-chennai-portfolio-projects-enquiries",
+    slug: "architect-website-design-chennai-portfolio-projects-enquiries",
+    title: "Architect Website Design in Chennai: Portfolio, Projects and Enquiries",
+    excerpt: "An architecture website should present completed work clearly, explain the studio's services and help prospective clients start a relevant conversation.",
     "content": [
       "An architecture website is often judged through its project portfolio. Visitors want to see the studio's design approach, understand the types of projects it takes on and learn how to discuss a new requirement. The website should make that exploration easy while representing each project accurately.",
       "### Curate projects instead of uploading everything",
@@ -1666,10 +1666,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "school-website-design-chennai-admissions-checklist",
-    "slug": "school-website-design-chennai-admissions-checklist",
-    "title": "School Website Design in Chennai: An Admissions-Ready Website Checklist",
-    "excerpt": "A school website should help parents understand the institution, find current admissions information and contact the right office.",
+    id: "school-website-design-chennai-admissions-checklist",
+    slug: "school-website-design-chennai-admissions-checklist",
+    title: "School Website Design in Chennai: An Admissions-Ready Website Checklist",
+    excerpt: "A school website should help parents understand the institution, find current admissions information and contact the right office.",
     "content": [
       "Parents often visit a school website before calling or visiting the campus. They want to understand the school's approach, classes offered, admission process, facilities and contact details. A useful website answers these questions clearly and keeps important information current.",
       "### Give the main pages a clear structure",
@@ -1706,10 +1706,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "logistics-company-website-design-services-coverage-quote-requests",
-    "slug": "logistics-company-website-design-services-coverage-quote-requests",
-    "title": "Logistics Company Website Design: Services, Coverage and Quote Requests",
-    "excerpt": "A logistics website should help business customers understand service coverage, shipment options and how to request a suitable quotation.",
+    id: "logistics-company-website-design-services-coverage-quote-requests",
+    slug: "logistics-company-website-design-services-coverage-quote-requests",
+    title: "Logistics Company Website Design: Services, Coverage and Quote Requests",
+    excerpt: "A logistics website should help business customers understand service coverage, shipment options and how to request a suitable quotation.",
     "content": [
       "A logistics or transport website needs to communicate operational details clearly. Business customers may want to know which routes are served, what shipment types are accepted, how quotations work and whom to contact. A generic homepage with a phone number is rarely enough for a complex service.",
       "### Explain the services the company actually provides",
@@ -1747,10 +1747,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "real-estate-website-design-chennai-property-listings-enquiries",
-    "slug": "real-estate-website-design-chennai-property-listings-enquiries",
-    "title": "Real Estate Agency Website Design in Chennai: Listings and Enquiries",
-    "excerpt": "A real estate website should make property details easy to compare and help buyers or tenants contact the responsible agent.",
+    id: "real-estate-website-design-chennai-property-listings-enquiries",
+    slug: "real-estate-website-design-chennai-property-listings-enquiries",
+    title: "Real Estate Agency Website Design in Chennai: Listings and Enquiries",
+    excerpt: "A real estate website should make property details easy to compare and help buyers or tenants contact the responsible agent.",
     "content": [
       "A real estate website is useful when visitors can understand what is available, where a property is located and how to request more information. A collection of attractive photos without accurate listing details can create confusion and unnecessary enquiries.",
       "### Structure listings around useful details",
@@ -1787,10 +1787,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "gym-website-design-chennai-memberships-timetables-trial-enquiries",
-    "slug": "gym-website-design-chennai-memberships-timetables-trial-enquiries",
-    "title": "Gym Website Design in Chennai: Memberships, Timetables and Trial Enquiries",
-    "excerpt": "A gym website should explain membership options, training facilities and class schedules while making it easy to request a visit or trial.",
+    id: "gym-website-design-chennai-memberships-timetables-trial-enquiries",
+    slug: "gym-website-design-chennai-memberships-timetables-trial-enquiries",
+    title: "Gym Website Design in Chennai: Memberships, Timetables and Trial Enquiries",
+    excerpt: "A gym website should explain membership options, training facilities and class schedules while making it easy to request a visit or trial.",
     "content": [
       "People comparing gyms usually want practical information before they visit. They may check location, opening hours, equipment, group classes, coaching options and membership terms. A gym website should answer those questions without forcing every visitor to call for basic details.",
       "### Explain the membership options",
@@ -1828,10 +1828,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "multi-location-business-website-design-unique-location-pages",
-    "slug": "multi-location-business-website-design-unique-location-pages",
-    "title": "How to Design a Website for a Multi-Location Business Without Duplicate Pages",
-    "excerpt": "A multi-location website should make each branch easy to find without publishing repetitive pages that add little value.",
+    id: "multi-location-business-website-design-unique-location-pages",
+    slug: "multi-location-business-website-design-unique-location-pages",
+    title: "How to Design a Website for a Multi-Location Business Without Duplicate Pages",
+    excerpt: "A multi-location website should make each branch easy to find without publishing repetitive pages that add little value.",
     "content": [
       "A business with several branches needs a website structure that helps customers find the right location. The challenge is to provide useful local information without creating many pages that repeat the same paragraphs and differ only by place name.",
       "### Create one clear location directory",
@@ -1869,10 +1869,10 @@ export const BLOG_POSTS: BlogPost[] = [
     "featuredImgColor": "from-[#0F172A] to-[#2563EB]"
   },
   {
-    "id": "travel-agency-website-design-packages-enquiry-journey",
-    "slug": "travel-agency-website-design-packages-enquiry-journey",
-    "title": "Travel Agency Website Design: Build Clear Packages and Enquiry Journeys",
-    "excerpt": "A travel website should help customers compare trip details and understand what is included before they request a quote or booking.",
+    id: "travel-agency-website-design-packages-enquiry-journey",
+    slug: "travel-agency-website-design-packages-enquiry-journey",
+    title: "Travel Agency Website Design: Build Clear Packages and Enquiry Journeys",
+    excerpt: "A travel website should help customers compare trip details and understand what is included before they request a quote or booking.",
     "content": [
       "A travel agency website should make trip information easier to compare. Visitors need to understand destinations, travel dates, inclusions, exclusions, booking conditions and how to ask a question. Attractive destination photographs can help, but they cannot replace accurate package information.",
       "### Build useful destination and package pages",
